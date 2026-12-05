@@ -40,6 +40,9 @@ To update after pulling new code, just re-run `./make_app.sh` and
 
 ### 1. Providers (the brains)
 
+Click the URL or API key field and press **⌘V** (Command–V) to paste.
+The API key stays masked. Click **Save** to apply your changes.
+
 **Menu bar → Settings… → Providers.** A provider is any
 OpenAI-compatible chat endpoint. Add one or more; each needs:
 
