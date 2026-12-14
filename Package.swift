@@ -24,5 +24,10 @@ let package = Package(
             dependencies: ["FileRenamerCore"],
             path: "Sources/FileRenamerService"
         ),
+        .testTarget(
+            name: "FileRenamerCoreTests",
+            dependencies: ["FileRenamerCore"],
+            path: "Tests/FileRenamerCoreTests"
+        ),
     ]
 )

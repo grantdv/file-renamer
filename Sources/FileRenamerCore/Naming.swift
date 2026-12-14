@@ -117,8 +117,10 @@ enum Naming {
         let patterns = [
             #"^[\d._\- ]+$"#,   // all digits / separators
             #"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"#,  // uuid
-            #"^\d{4}-\d{2}-\d{2}([-_ ]?(photo|image|screenshot|screen shot|scan|pic|picture|img|dsc)?\d*)?$"#,  // date-only or date + generic word
-            #"^(img|dsc|dcim|pxl|ivm)([_- ]?\d+)*$"#,  // camera / phone sequences
+            #"^\d{4}-\d{2}-\d{2}([-_ ]?(photo|image|screenshot|screen shot|scan|pic|picture|img|dsc)?([-_ ]?\d+)?)?$"#,  // date-only or date + generic word
+            #"^(img|dscf|dsc|dcim|pxl|ivm)([-_ ]?\d+)*$"#,  // camera / phone sequences
+            #"^\d{3,4}[a-z]\d{3,4}$"#,  // camera sequences like 413A3860
+            #"^\d{6,}([_-].*)?$"#,  // long digit runs, e.g. export prefixes "69593328516__..."
             #"^(photo|picture|image|pic|screenshot|scan|download|untitled|copy|temp|temporary|sample|test|output|export|file|document|notes?|draft|new|report)([-_ ]?\d+)?$"#,  // single generic word
             #"^new (file|folder|document)( \d+)?$"#,
             #"^screenshot( |$)"#,  // "Screenshot 2026-11-18 at 07.31.00"

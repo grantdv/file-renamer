@@ -18,7 +18,7 @@ enum NamingEngine {
         guard kind != .unsupported else { return .skipped("unsupported file type (.\(ext))") }
 
         // Skip files that already carry a human name — the user clearly named them.
-        if !forceNaming, Naming.looksAutoNamed(url.lastPathComponent) {
+        if !forceNaming, !Naming.looksAutoNamed(url.lastPathComponent) {
             return .skipped("already has a human name")
         }
 
