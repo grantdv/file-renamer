@@ -15,6 +15,7 @@ final class NamingTests: XCTestCase {
             "69593328516__316FE308-C4A8-4A89-A81B-3675B23C9EB7.jpg",
             "2026-11-18 photo 1234.jpg",              // date + generic word
             "Screenshot 2026-11-18 at 07.31.00.png",
+            "CleanShot 2026-12-14 at 3.35.35 PM@2x.jpg",
             "screenshot1.png",
             "scan001.pdf",
             "untitled.txt",

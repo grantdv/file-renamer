@@ -123,7 +123,7 @@ enum Naming {
             #"^\d{6,}([_-].*)?$"#,  // long digit runs, e.g. export prefixes "69593328516__..."
             #"^(photo|picture|image|pic|screenshot|scan|download|untitled|copy|temp|temporary|sample|test|output|export|file|document|notes?|draft|new|report)([-_ ]?\d+)?$"#,  // single generic word
             #"^new (file|folder|document)( \d+)?$"#,
-            #"^screenshot( |$)"#,  // "Screenshot 2026-11-18 at 07.31.00"
+            #"^(screenshot|cleanshot)( |$)"#,  // "Screenshot/CleanShot 2026-11-18 at 07.31.00"  // "Screenshot 2026-11-18 at 07.31.00"
             #"^screen[-_ ]?shot"#,
             #"^copy of .+$"#,
             #" \(\d+\)$"#  // trailing " (2)" duplicate marker
